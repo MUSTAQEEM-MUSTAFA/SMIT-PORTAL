@@ -1,0 +1,124 @@
+.paraBox {
+    width: 98%;
+    margin: auto;
+}
+
+.paraBox p {
+    font-size: 14px;
+    font-weight: 500;
+    color: hsl(221, 83%, 33%);
+    padding: 14px 12px;
+    border-radius: 10px;
+    background-color: hsl(219, 88%, 97%);
+}
+
+.buttonBox {
+    margin-top: 1%;
+    width: 98%;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.buttonBox button {
+    background-color: rgb(8, 114, 220);
+    padding: 9px 18px;
+    font-size: 14px;
+    border-radius: 6px;
+    color: #fff;
+    border: 0;
+    outline: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.last {
+    width: 100%;
+}
+
+.last table {
+    background-color: transparent;
+    margin: 12px auto;
+    /* width: 100%; */
+}
+
+table th {
+    background-color: transparent;
+}
+
+#lastBtn button {
+    background-color: rgb(8, 114, 220);
+    padding: 16px 13px;
+    font-size: 12px;
+    border-radius: 6px;
+    color: #fff;
+    border: 0;
+    outline: 0;
+    display: flex;
+    font-weight: 500;
+    justify-content: center;
+    align-items: center;
+}
+
+@media only screen and (max-width:600px) {
+    #lastBtn button {
+        font-size: 6px;
+        padding: 2px 6px;
+    }
+
+    .last table {
+        margin-top: -14%;
+        /* width: 100%; */
+    }
+
+    .last table {
+        transform: scale(0.79);
+        margin-top: -5%;
+    }
+
+}
+
+@media only screen and (max-width:374px) {
+    #lastBtn button {
+        font-size: 6px;
+        /* padding: 2px 61px; */
+        /* background-color: aqua; */
+    }
+
+    .last table {
+        transform: scale(0.55);
+        margin-top: -19%;
+    }
+
+
+}
+
+@media only screen and (max-width:320px) {
+    #lastBtn button {
+        font-size: 6px;
+        padding: 2px 6px;
+    }
+
+    .last table {
+        transform: scale(0.48);
+        margin-top: -25%;
+    }
+
+
+}
+@media only screen and (max-width:431px) {
+    #lastBtn button {
+        font-size: 6px;
+        /* padding: 2px 61px; */
+        /* background-color: aqua; */
+    }
+
+    .last table {
+        transform: scale(0.60);
+        margin-top: -13%;
+    }
+
+
+}

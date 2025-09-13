@@ -1,0 +1,144 @@
+#Completed {
+    background-color: dodgerblue;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 13px;
+    text-align: center;
+    height: 100%;
+}
+
+#okay {
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: end;
+    opacity: 0.6;
+}
+
+.info-box {
+    border: 1px solid #ddd;
+    width: 100%;
+    border-radius: 6px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    width: fit-content;
+    font-family: Arial, sans-serif;
+    width: 94.9%;
+    margin: auto;
+}
+
+.last {
+    margin-top: 2%;
+}
+
+.info-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #2a2a2a;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.info-box h3 span{
+    margin-top: 0.4%;
+}
+
+.info-box ul {
+    margin: 0px 2.5%;
+    padding-left: 20px;
+}
+
+.info-box li {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+.info-icon {
+    display: inline-block;
+    margin-right: 5px;
+    color: #555;
+}
+
+.last table th {
+    background-color: #fff;
+}
+
+.last table td {
+    /* background-color: #e1dfdf; */
+    border-top: 1px solid #cecdcd;
+    padding-top: 14px;
+    padding-bottom: 16px;
+}
+.endText p{
+    text-align: center;
+    color: #999;
+    margin-top: 2%;
+    font-size: 14px;
+}
+
+@media only screen and (max-width:600px) {
+    .info-box h3{
+        font-size: 16px;
+    }
+    .info-box ul li{
+        font-size: 12px;
+    }
+    .last table {
+        transform: scale(0.80);
+        /* background-color: #999; */
+    }
+
+    #okay {
+        margin-top: 11%;
+    }
+    .endText p{
+   padding: 20px;
+    font-size: 10px;
+}
+}
+
+@media only screen and (max-width:500px) {
+    .info-box h3{
+        font-size: 13px;
+    }
+    .info-box ul li{
+        font-size: 10px;
+    }
+    .last table {
+        transform: scale(0.60);
+        /* background-color: #999; */
+    }
+
+    #okay {
+        /* margin-top: 11%; */
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .info-box h3{
+        font-size: 11px;
+    }
+    .info-box ul li{
+        font-size: 9px;
+    }
+    .last table {
+        transform: scale(0.50);
+        /* background-color: #999; */
+    }
+
+    #okay {
+        /* margin-top: 11%; */
+    }
+}
+
+@media only screen and (max-width:300px) {
+    .last table {
+        transform: scale(0.40);
+        /* background-color: #999; */
+    }
+
+    #okay {
+        /* margin-top: 11%; */
+    }
+}

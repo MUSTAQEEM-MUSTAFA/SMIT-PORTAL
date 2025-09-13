@@ -1,0 +1,37 @@
+#course-nav{
+    width: 130%;
+    display: flex;
+    justify-content: space-between;
+}
+#course-nav>div{
+    display: flex;
+}
+#main-card{
+    width: 80%;
+    height: auto;
+}
+#main-card .firstHalf{
+    height: 45%;
+}
+.secondHalf{
+    background-color: #fff;
+    width: auto;
+    border-bottom-left-radius: 17px;
+    border-bottom-right-radius: 17px;
+    padding-top: 4%;
+    padding-bottom: 4%;
+}
+
+@media only screen and (max-width:600px) {
+    .dashboard{
+        display: flex;
+        justify-content: center;
+        align-items: center ;
+    }
+    #main-card{
+    width: 95%;
+    /* background: #000; */
+    height: auto;
+    margin-left: -3%;
+}
+}
